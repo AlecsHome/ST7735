@@ -6,8 +6,8 @@
 2 VCC 	VCC
 3 SCK 	13
 4 SDA 	11
-5 RES 	9    RST
-6 RS 	8    DC
+5 RES 	8    
+6 RS 	9    
 7 CS 	10
 8 LEDA 	3.3V подсветка
 
@@ -23,12 +23,12 @@
 
 
 ST7735 TFT SPI display pins for Arduino Uno/Nano:
-
+                 SPI
  * LED =   3.3V
- * SCK =   13
+ * SCK =   13    SCK
  * SDA =   11    MOSI
- * A0 =    8
- * RESET = 9
+ * A0 =    9
+ * RESET = 8
  * CS =    10    CS & DC
  * GND =   GND
  * VCC =   5V
